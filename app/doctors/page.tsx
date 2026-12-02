@@ -3,7 +3,11 @@ import React from 'react';
 import Link from 'next/link';
 import { Navbar } from '@/components/nav/Navbar';
 import { Footer } from '@/components/footer/Footer';
-import { getDoctorPortalUrl, getHospitalPortalUrl } from '@/lib/config';
+import { PatientHubLink } from '@/components/nav/PatientHubLink';
+import {
+  getDoctorPortalUrl,
+  getHospitalPortalUrl,
+} from '@/lib/config';
 import {
   ClipboardCheck,
   ShieldCheck,
@@ -110,8 +114,6 @@ const PIPELINE_STAGES = [
 export default function DoctorsPage() {
   const doctorPortalUrl = getDoctorPortalUrl();
   const hospitalPortalUrl = getHospitalPortalUrl();
-  const patientAppUrl =
-    process.env.NEXT_PUBLIC_PATIENT_APP_URL || 'http://localhost:5173/';
 
   return (
     <div className="min-h-screen bg-[#FAFAFA] text-[#0F172A] flex flex-col font-sans">
@@ -154,15 +156,12 @@ export default function DoctorsPage() {
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
 
-                  <a
-                    href={patientAppUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <PatientHubLink
                     className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-200/90 text-sm font-bold shadow-xs transition"
                   >
                     <span>Open Patient Hub</span>
                     <ArrowRight className="w-4 h-4 text-[#0D5C53]" />
-                  </a>
+                  </PatientHubLink>
                 </div>
               </div>
 
@@ -354,15 +353,12 @@ export default function DoctorsPage() {
                 </div>
 
                 <div className="flex flex-wrap items-center gap-3">
-                  <a
-                    href={patientAppUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <PatientHubLink
                     className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#0D3D2B] hover:bg-[#092C1F] text-white text-xs sm:text-sm font-bold shadow-sm transition"
                   >
                     <span>Go to Patient Hub</span>
                     <ArrowRight className="w-4 h-4" />
-                  </a>
+                  </PatientHubLink>
 
                   <a
                     href="tel:108"

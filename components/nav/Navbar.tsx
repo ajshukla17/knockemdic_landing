@@ -12,16 +12,19 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import { BRAND_CONFIG } from '@/lib/constants';
-import { getDoctorPortalUrl, getHospitalPortalUrl } from '@/lib/config';
+import {
+  getDoctorPortalUrl,
+  getHospitalPortalUrl,
+} from '@/lib/config';
+import { usePatientAppUrl } from '@/lib/usePatientAppUrl';
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const patientAppUrl = usePatientAppUrl();
 
   const doctorPortalUrl = getDoctorPortalUrl();
   const hospitalPortalUrl = getHospitalPortalUrl();
-  const patientAppUrl =
-    process.env.NEXT_PUBLIC_PATIENT_APP_URL || 'http://localhost:5173/';
 
   useEffect(() => {
     const handleScroll = () => {
@@ -83,16 +86,15 @@ export function Navbar() {
 
           {/* Right: Patient App CTA + Mobile Menu Toggle */}
           <div className="flex items-center gap-3 shrink-0">
-            <button
-              type="button"
-              onClick={() =>
-                window.open(patientAppUrl, '_blank', 'noopener,noreferrer')
-              }
+            <a
+              href={patientAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0D3D2B] hover:bg-[#092C1F] text-white text-sm font-bold shadow-md shadow-[#0D3D2B]/15 hover:shadow-lg hover:shadow-[#0D3D2B]/20 transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0D3D2B]/40"
             >
               <span>Get Started</span>
               <ArrowRight className="w-4 h-4" />
-            </button>
+            </a>
 
             <button
               type="button"
@@ -165,17 +167,16 @@ export function Navbar() {
           </nav>
 
           <div className="mt-4 pt-4 border-t border-slate-100">
-            <button
-              type="button"
-              onClick={() => {
-                setIsMobileMenuOpen(false);
-                window.open(patientAppUrl, '_blank', 'noopener,noreferrer');
-              }}
+            <a
+              href={patientAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setIsMobileMenuOpen(false)}
               className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#0D3D2B] hover:bg-[#092C1F] text-white text-sm font-bold shadow-md transition cursor-pointer"
             >
               <span>Get Started</span>
               <ArrowRight className="w-4 h-4" />
-            </button>
+            </a>
           </div>
         </div>
       )}

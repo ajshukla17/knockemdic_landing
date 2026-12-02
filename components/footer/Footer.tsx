@@ -57,6 +57,11 @@ export function Footer() {
             <h4 className="text-sm font-bold text-white uppercase tracking-wider">Patient Care</h4>
             <ul className="space-y-2 text-slate-400">
               <li>
+                <Link href="/about" className="hover:text-white transition">
+                  About KnockMedic
+                </Link>
+              </li>
+              <li>
                 <Link href="/doctors" className="hover:text-white transition">
                   Find Doctors &amp; Hospitals
                 </Link>
@@ -83,7 +88,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/reviews" className="hover:text-white transition">
-                  Patient Reviews &amp; Ratings
+                  Our Ideology &amp; Standards
                 </Link>
               </li>
             </ul>

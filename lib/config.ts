@@ -4,6 +4,19 @@
 
 const DEFAULT_DOCTOR_PORTAL_URL = 'https://partners.knockmedic.com';
 const DEFAULT_HOSPITAL_PORTAL_URL = 'https://hospital.knockmedic.com';
+const DEFAULT_PATIENT_APP_URL = 'http://localhost:5173/';
+
+/**
+ * Returns the URL for the Patient Hub app ("Get Started" CTA).
+ * Reads NEXT_PUBLIC_PATIENT_APP_URL (with optional VITE_PATIENT_APP_URL fallback).
+ */
+export function getPatientAppUrl(): string {
+  const envUrl =
+    process.env.NEXT_PUBLIC_PATIENT_APP_URL?.trim() ||
+    process.env.VITE_PATIENT_APP_URL?.trim();
+
+  return envUrl || DEFAULT_PATIENT_APP_URL;
+}
 
 /**
  * Returns the URL for the Doctor & Lab Partner portal.
