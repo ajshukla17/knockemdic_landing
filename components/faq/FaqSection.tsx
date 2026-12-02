@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { ChevronDown, HelpCircle, Sparkles } from 'lucide-react';
 
 interface FaqItem {
@@ -30,14 +31,14 @@ const FAQS: FaqItem[] = [
     tag: 'Home Diagnostics',
     question: 'Can I get lab tests collected at home with digital reports (ghar pe lab test)?',
     answer:
-      'Yes! KnockMedic offers NABL-accredited diagnostic lab packages with doorstep sample collection across 50+ Indian cities. Certified phlebotomists collect blood or urine samples at your scheduled morning slot, and smart digital reports highlighting key health biomarkers are delivered to your phone in 6 to 12 hours.',
+      'Yes! KnockMedic offers NABL-accredited diagnostic lab packages with doorstep sample collection. Certified phlebotomists collect blood or urine samples at your scheduled morning slot, and smart digital reports highlighting key health biomarkers are delivered to your phone in 6 to 12 hours.',
   },
   {
     id: 'verified-doctors',
     tag: 'NMC Verification',
     question: 'Are all doctors and hospitals on KnockMedic verified?',
     answer:
-      'Absolutely. Every practitioner on KnockMedic is cross-verified against National Medical Commission (NMC) and State Medical Council official databases before joining. We partner exclusively with accredited clinics and top hospital networks including Apollo, Fortis, Max, and Manipal.',
+      'Absolutely. Every practitioner on KnockMedic is cross-verified against National Medical Commission (NMC) and State Medical Council official databases before joining, across accredited clinics and hospital partners.',
   },
   {
     id: 'ai-triage',
@@ -135,12 +136,12 @@ export function FaqSection() {
             </p>
           </div>
 
-          <a
-            href="mailto:knockmedic@gmail.com"
+          <Link
+            href="/services"
             className="py-2.5 px-5 rounded-xl bg-[#0D5C53] hover:bg-[#063B35] text-white font-bold text-xs shadow-sm transition shrink-0"
           >
-            Contact Health Support
-          </a>
+            Explore Care Support
+          </Link>
         </div>
       </div>
     </section>

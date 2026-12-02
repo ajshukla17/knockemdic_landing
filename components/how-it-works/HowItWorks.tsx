@@ -7,7 +7,7 @@ export function HowItWorks() {
       number: '01',
       icon: Search,
       title: 'Search & Choose',
-      description: 'Filter 15,000+ verified doctors by specialty, city, experience, or instant video availability.',
+      description: 'Filter verified doctors by specialty, city, experience, or instant video availability.',
     },
     {
       number: '02',

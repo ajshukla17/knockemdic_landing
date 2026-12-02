@@ -35,7 +35,7 @@ const QUICK_ACTIONS: QuickActionOption[] = [
     id: 'doctor',
     title: 'Find the Right Doctor',
     subtitle: 'Get help choosing a specialist • Video or in-clinic',
-    badge: '15k+ Verified',
+    badge: 'Video & Clinic',
     icon: Stethoscope,
     suggestedPrompt: 'I need help choosing the right specialist doctor for consultation.',
   },

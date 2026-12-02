@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { Search, MapPin, ShieldAlert, Star, CheckCircle, Clock, Video, Activity, Sparkles } from 'lucide-react';
+import { Search, MapPin, ShieldAlert, CheckCircle, Clock, Video, Activity, Sparkles } from 'lucide-react';
 import { EmergencyModal } from '../sos/EmergencyModal';
 import { CityDropdown } from '../doctors/CityDropdown';
 
@@ -86,15 +86,11 @@ export function HeroSection() {
               <div className="flex flex-wrap items-center gap-6 pt-2 text-xs font-semibold text-slate-600">
                 <div className="flex items-center space-x-1.5">
                   <CheckCircle className="w-4 h-4 text-[#0D5C53]" />
-                  <span>100% MCI/NMC Verified Doctors</span>
+                  <span>Verified Doctors</span>
                 </div>
                 <div className="flex items-center space-x-1.5">
                   <Clock className="w-4 h-4 text-[#0D5C53]" />
-                  <span>&lt; 10 Min Ambulance Dispatch</span>
-                </div>
-                <div className="flex items-center space-x-1.5">
-                  <Star className="w-4 h-4 text-amber-500 fill-amber-500" />
-                  <span>4.9/5 Rating (50,000+ Reviews)</span>
+                  <span>24/7 Ambulance Dispatch</span>
                 </div>
               </div>
             </div>
@@ -158,8 +154,8 @@ export function HeroSection() {
                           DS
                         </div>
                         <div>
-                          <div className="text-xs font-bold text-white">Dr. Ananya Sharma</div>
-                          <div className="text-[10px] text-slate-400">Cardiologist • Apollo Mumbai</div>
+                          <div className="text-xs font-bold text-white">Cardiology Specialist</div>
+                          <div className="text-[10px] text-slate-400">Cardiologist • Mumbai</div>
                         </div>
                       </div>
                       <span className="px-2 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-bold flex items-center gap-1">

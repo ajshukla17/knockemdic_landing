@@ -56,7 +56,7 @@ export function JsonLd() {
     logo: 'https://knockmedic.in/images/logo.png',
     image: 'https://knockmedic.in/images/logo.png',
     description:
-      'Connecting patients across India with 15,000+ NMC verified doctors, 24/7 ambulance emergency SOS, doorstep NABL lab sample collection, and hospital finders.',
+      'Connecting patients across India with verified doctors, 24/7 ambulance emergency SOS, doorstep NABL lab sample collection, and hospital finders.',
     telephone: '+91-800-555-0199',
     priceRange: '₹300 - ₹2000',
     address: {
@@ -95,13 +95,6 @@ export function JsonLd() {
       'Gynecology',
       'Orthopedic',
     ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      reviewCount: '52480',
-      bestRating: '5',
-      worstRating: '1',
-    },
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: [

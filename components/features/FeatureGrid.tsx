@@ -52,7 +52,7 @@ export function FeatureGrid() {
                   </li>
                   <li className="flex items-center space-x-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0D5C53]" />
-                    <span>Verified hospital doctors from Apollo, Max & Fortis</span>
+                    <span>Verified clinic and hospital doctors</span>
                   </li>
                   <li className="flex items-center space-x-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0D5C53]" />
@@ -142,11 +142,11 @@ export function FeatureGrid() {
                 <ul className="space-y-2 text-xs font-semibold text-slate-700 mb-8">
                   <li className="flex items-center space-x-2">
                     <CheckCircle2 className="w-4 h-4 text-cyan-600" />
-                    <span>Free home sample collection across 50+ cities</span>
+                    <span>Convenient doorstep home sample collection</span>
                   </li>
                   <li className="flex items-center space-x-2">
                     <CheckCircle2 className="w-4 h-4 text-cyan-600" />
-                    <span>Thyrocare & Dr. Lal PathLabs partners</span>
+                    <span>Certified NABL-accredited lab partners</span>
                   </li>
                   <li className="flex items-center space-x-2">
                     <CheckCircle2 className="w-4 h-4 text-cyan-600" />

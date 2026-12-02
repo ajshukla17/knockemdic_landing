@@ -29,7 +29,7 @@ export async function DoctorsSection() {
             href="#doctors"
             className="mt-4 md:mt-0 inline-flex items-center space-x-2 text-sm font-bold text-[#0D5C53] hover:text-[#063B35] group"
           >
-            <span>View All 15,000+ Doctors</span>
+            <span>View All Doctors</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
           </Link>
         </div>

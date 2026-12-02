@@ -65,7 +65,7 @@ export default function ServicesPage() {
               <div className="space-y-2">
                 <h3 className="font-bold text-slate-900 text-base">What It Does</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Connects you with NMC-registered medical practitioners across 30+ specialties for instant HD video consults or guaranteed clinic appointment slots.
+                  Connects you with NMC-registered medical practitioners across medical specialties for instant HD video consults or guaranteed clinic appointment slots.
                 </p>
               </div>
 

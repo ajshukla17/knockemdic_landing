@@ -1,10 +1,7 @@
-import React, { Suspense } from 'react';
+import React from 'react';
 import type { Metadata } from 'next';
 import { Navbar } from '@/components/nav/Navbar';
 import { HeroSection } from '@/components/hero/HeroSection';
-import { TrustStrip } from '@/components/trust/TrustStrip';
-import { DoctorsSection } from '@/components/doctors/DoctorsSection';
-import { DoctorsSkeleton } from '@/components/doctors/DoctorsSkeleton';
 import { HowItWorks } from '@/components/how-it-works/HowItWorks';
 import { FeatureGrid } from '@/components/features/FeatureGrid';
 import { Testimonials } from '@/components/testimonials/Testimonials';
@@ -24,18 +21,6 @@ export default function HomePage() {
         <Navbar />
 
         <HeroSection />
-
-        <TrustStrip />
-
-        <Suspense fallback={
-          <div className="py-20 bg-[#FAFAFA]">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <DoctorsSkeleton />
-            </div>
-          </div>
-        }>
-          <DoctorsSection />
-        </Suspense>
 
         <HowItWorks />
 

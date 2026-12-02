@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { PhoneCall, Mail, MapPin, ShieldAlert, Heart } from 'lucide-react';
+import { PhoneCall, MapPin, ShieldAlert, Heart } from 'lucide-react';
 import { BRAND_CONFIG } from '@/lib/constants';
 
 export function Footer() {
@@ -41,20 +41,13 @@ export function Footer() {
             </Link>
 
             <p className="text-slate-400 text-xs leading-relaxed max-w-sm">
-              KnockMedic is India&apos;s leading consumer healthcare ecosystem, connecting patients with 15,000+ verified doctors, 24/7 ambulance emergency dispatch, home lab diagnostics, and AI symptom triage.
+              KnockMedic is a connected consumer healthcare ecosystem, helping patients access verified doctors, 24/7 ambulance emergency dispatch, home lab diagnostics, and AI symptom triage.
             </p>
 
             <div className="pt-2 space-y-2 text-slate-300">
               <div className="flex items-center space-x-2">
                 <MapPin className="w-4 h-4 text-[#0D5C53]" />
-                <span>KnockMedic </span>
-              </div>
-              <div className="flex items-center space-x-2">
-                <Mail className="w-4 h-4 text-[#0D5C53]" />
-                <span>knockmedic@gmail.com</span>
-              </div>
-              <div className="flex items-center space-x-2">
-                
+                <span>KnockMedic</span>
               </div>
             </div>
           </div>
@@ -158,12 +151,10 @@ export function Footer() {
 
         {/* Medical Disclaimer */}
         <div className="mt-12 pt-8 border-t border-slate-900 text-[11px] text-slate-500 space-y-3">
-          <p>
-            <strong>Medical Disclaimer:</strong> KnockMedic provides a digital marketplace connecting patients with registered medical practitioners and licensed ambulance providers. KnockMedic does not directly render medical advice or treatment. In life-threatening cardiac or trauma emergencies, immediately call national 108 or visit the nearest hospital emergency room.
-          </p>
+          
 
           <div className="flex flex-col sm:flex-row items-center justify-between pt-4 border-t border-slate-900 text-slate-400">
-            <div>© {new Date().getFullYear()} KnockMedic . All rights reserved.</div>
+            <div>© {new Date().getFullYear()} KnockMedic Book now. All rights reserved.</div>
             <div className="flex items-center space-x-1 mt-2 sm:mt-0">
               <span>Made with</span>
               <Heart className="w-3.5 h-3.5 text-red-500 fill-red-500" />

@@ -1,61 +1,61 @@
 import type { Metadata } from 'next';
 import React from 'react';
-import Image from 'next/image';
+import Link from 'next/link';
 import { Navbar } from '@/components/nav/Navbar';
 import { Footer } from '@/components/footer/Footer';
-import { Star, CheckCircle2, ShieldCheck } from 'lucide-react';
+import {
+  HeartPulse,
+  Home,
+  ShieldCheck,
+  Stethoscope,
+  Sparkles,
+  ArrowRight,
+  Quote,
+} from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Patient & Doctor Reviews & Ratings',
+  title: 'Our Ideology & Care Standards | KnockMedic',
   description:
-    'Read verified patient reviews and ratings for online doctor appointments, emergency 24/7 ambulance SOS dispatch & doorstep lab test bookings.',
+    'Read about KnockMedic’s core healthcare ideology — timely emergency support, doorstep preventive care, and transparent medical standards.',
 };
 
 export default function ReviewsPage() {
-  const reviews = [
+  const principles = [
     {
-      name: 'Ritu Sen',
-      city: 'Kolkata',
-      role: 'Patient Family Member',
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop',
-      rating: 5,
-      date: 'July 2026',
-      service: 'Ambulance SOS',
-      comment:
-        'When my father experienced acute chest tightness at 2 AM, the KnockMedic Ambulance SOS dispatched an ICU vehicle with an O2 paramedic within 7 minutes. It saved critical time before reaching the hospital. Incredible service!',
+      label: 'Access & Urgency',
+      title: 'Rapid Care, Right There',
+      note: 'When someone needs medical help, minutes and clarity matter. Our triage and 108 emergency coordination are built to remove hesitation when every moment counts.',
+      footer: 'Built around calm urgent response',
+      icon: HeartPulse,
+      iconClass: 'bg-rose-50 text-rose-600 border-rose-200/80',
+      badgeClass: 'bg-rose-50 text-rose-700 border-rose-200/80',
     },
     {
-      name: 'Dr. Vivek Deshpande',
-      city: 'Mumbai',
-      role: 'Consultant Cardiologist',
-      avatar: 'https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=200&auto=format&fit=crop',
-      rating: 5,
-      date: 'June 2026',
-      service: 'Teleconsultation',
-      comment:
-        'As a practicing doctor, KnockMedic’s app simplifies my video consult schedules immensely. Patient records and lab history are pre-loaded cleanly so I can provide accurate care without administrative hassle.',
+      label: 'Doorstep Care',
+      title: 'Healthcare Without Waiting Rooms',
+      note: 'From neighborhood screening camps to home sample pickup and video consults, routine healthcare should fit comfortably around a family’s day.',
+      footer: 'Designed for everyday convenience',
+      icon: Home,
+      iconClass: 'bg-[#E6F4F1] text-[#0D5C53] border-emerald-200/80',
+      badgeClass: 'bg-[#E6F4F1] text-[#0D5C53] border-emerald-200/80',
     },
     {
-      name: 'Karthik Ramanathan',
-      city: 'Bengaluru',
-      role: 'IT Professional',
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop',
-      rating: 5,
-      date: 'July 2026',
-      service: 'Pediatric Video Consult',
-      comment:
-        'Booking a pediatrician for my toddler used to mean waiting 2 hours in a crowded clinic. With KnockMedic, we had an HD video consultation with Dr. Priya in 10 minutes from home. Prescriptions were sent instantly.',
+      label: 'Practitioner Ethics',
+      title: 'Credential First, Directory Second',
+      note: 'Doctors go live only after passing proper NMC and State Medical Council checks — because trust in healthcare must be earned, never simulated.',
+      footer: 'Honest clinical verification',
+      icon: Stethoscope,
+      iconClass: 'bg-sky-50 text-sky-700 border-sky-200/80',
+      badgeClass: 'bg-sky-50 text-sky-700 border-sky-200/80',
     },
     {
-      name: 'Sunita & Ramesh Agrawal',
-      city: 'New Delhi',
-      role: 'Senior Citizens',
-      avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop',
-      rating: 5,
-      date: 'May 2026',
-      service: 'Home Lab Sample Collection',
-      comment:
-        'Getting blood drawn used to be stressful for my diabetic husband. The phlebotomist arrived on time, was extremely gentle, and our smart digital report was delivered to our WhatsApp by 4 PM.',
+      label: 'Privacy & Simplicity',
+      title: 'Respecting Patients and Their Data',
+      note: 'Clear upfront pricing, zero spammy claims, and private health access — every screen on KnockMedic exists to help patients focus on recovery and prevention.',
+      footer: 'Clean & patient-first engineering',
+      icon: ShieldCheck,
+      iconClass: 'bg-violet-50 text-violet-700 border-violet-200/80',
+      badgeClass: 'bg-violet-50 text-violet-700 border-violet-200/80',
     },
   ];
 
@@ -63,106 +63,94 @@ export default function ReviewsPage() {
     <div className="min-h-screen bg-[#FAFAFA] text-[#0F172A] flex flex-col font-sans">
       <Navbar />
 
-      <main className="pt-28 pb-20 flex-1">
-        {/* Header & Rating Banner */}
-        <div className="bg-white border-b border-slate-200/80 py-12 md:py-16">
+      <main className="flex-1">
+        {/* Header */}
+        <div className="bg-gradient-to-b from-[#E6F4F1]/60 via-[#FAFAFA] to-[#FAFAFA] border-b border-slate-200/80 pt-28 pb-14 md:pt-32 md:pb-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl space-y-4">
-              <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-[#E6F4F1] text-[#0D5C53] text-xs font-bold uppercase tracking-wider">
-                <ShieldCheck className="w-4 h-4 text-[#0D5C53]" />
-                <span>Verified Feedback</span>
+              <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-white border border-emerald-200/80 text-[#0D5C53] text-xs font-bold uppercase tracking-wider shadow-xs">
+                <Sparkles className="w-3.5 h-3.5 text-[#FF5A36]" />
+                <span>The KnockMedic Ideology</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight">
-                Patient & Doctor Reviews
+                What We Stand For at KnockMedic
               </h1>
 
-              {/* Credibility Note */}
-              <div className="bg-emerald-50 border border-emerald-200/60 p-4 rounded-2xl flex items-start space-x-3 text-xs text-slate-700">
-                <CheckCircle2 className="w-5 h-5 text-[#0D5C53] shrink-0 mt-0.5" />
-                <div>
-                  <strong className="font-bold text-slate-900">Verification Statement: </strong>
-                  Reviews from verified patients and consulting doctors on the KnockMedic platform.
-                </div>
-              </div>
-            </div>
-
-            {/* Aggregate Score Summary */}
-            <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl bg-slate-900 text-white p-6 rounded-3xl border border-slate-800">
-              <div className="space-y-1">
-                <div className="text-3xl font-black text-white flex items-center gap-2">
-                  <span>4.9 / 5.0</span>
-                  <div className="flex items-center">
-                    {Array.from({ length: 5 }).map((_, i) => (
-                      <Star key={i} className="w-4 h-4 text-amber-500 fill-amber-500" />
-                    ))}
-                  </div>
-                </div>
-                <div className="text-xs text-slate-400">Average Patient Rating</div>
-              </div>
-
-              <div className="space-y-1">
-                <div className="text-3xl font-black text-[#10B981]">50,000+</div>
-                <div className="text-xs text-slate-400">Completed Consultations</div>
-              </div>
-
-              <div className="space-y-1">
-                <div className="text-3xl font-black text-[#FF5A36]">&lt; 10 Mins</div>
-                <div className="text-xs text-slate-400">Average Ambulance Response</div>
-              </div>
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Instead of publishing synthetic ratings or placeholder stories, we
+                prefer sharing the principles shaping KnockMedic from day one —
+                verified care, rapid access, and doorstep prevention.
+              </p>
             </div>
           </div>
         </div>
 
-        {/* Testimonials Grid */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        {/* Ideology Cards Grid */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {reviews.map((review, idx) => (
-              <div
-                key={idx}
-                className="bg-white rounded-3xl p-8 border border-slate-200/90 shadow-sm hover:shadow-lg transition space-y-6 flex flex-col justify-between"
-              >
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center space-x-1">
-                      {Array.from({ length: review.rating }).map((_, i) => (
-                        <Star key={i} className="w-4 h-4 text-amber-500 fill-amber-500" />
-                      ))}
+            {principles.map((item) => {
+              const Icon = item.icon;
+              return (
+                <div
+                  key={item.title}
+                  className="bg-white rounded-3xl p-8 border border-slate-200/90 shadow-sm hover:shadow-lg transition space-y-6 flex flex-col justify-between"
+                >
+                  <div className="space-y-4">
+                    <div className="flex items-center justify-between">
+                      <span
+                        className={`px-3 py-1 rounded-full border text-[11px] font-bold ${item.badgeClass}`}
+                      >
+                        {item.label}
+                      </span>
+                      <Quote className="w-7 h-7 text-[#0D5C53]/20" />
                     </div>
 
-                    <span className="px-3 py-1 rounded-full bg-[#E6F4F1] text-[#0D5C53] text-[11px] font-bold">
-                      {review.service}
-                    </span>
+                    <h2 className="text-xl font-extrabold text-slate-900 tracking-tight">
+                      {item.title}
+                    </h2>
+
+                    <p className="text-slate-700 text-sm sm:text-base leading-relaxed italic">
+                      &quot;{item.note}&quot;
+                    </p>
                   </div>
 
-                  <p className="text-slate-700 text-sm sm:text-base leading-relaxed italic">
-                    &quot;{review.comment}&quot;
-                  </p>
-                </div>
-
-                <div className="pt-4 border-t border-slate-100 flex items-center space-x-4">
-                  <div className="relative w-12 h-12 rounded-full overflow-hidden bg-slate-200 shrink-0">
-                    <Image
-                      src={review.avatar}
-                      alt={review.name}
-                      fill
-                      sizes="48px"
-                      className="object-cover"
-                    />
-                  </div>
-
-                  <div>
-                    <div className="font-bold text-slate-900 text-sm flex items-center gap-1.5">
-                      <span>{review.name}</span>
-                      <CheckCircle2 className="w-4 h-4 text-[#0D5C53]" />
+                  <div className="pt-4 border-t border-slate-100 flex items-center space-x-3.5">
+                    <div
+                      className={`w-11 h-11 rounded-xl border flex items-center justify-center shrink-0 ${item.iconClass}`}
+                    >
+                      <Icon className="w-5 h-5" />
                     </div>
-                    <div className="text-xs text-slate-500">
-                      {review.role} • {review.city} ({review.date})
+
+                    <div>
+                      <div className="font-bold text-slate-900 text-sm">
+                        KnockMedic Core Principle
+                      </div>
+                      <div className="text-xs text-slate-500">{item.footer}</div>
                     </div>
                   </div>
                 </div>
+              );
+            })}
+          </div>
+
+          <div className="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/90 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <div className="text-base font-extrabold text-slate-900">
+                Explore Our Doctor Onboarding Standards
               </div>
-            ))}
+              <p className="text-xs sm:text-sm text-slate-600">
+                See how practitioners complete Medical Council verification before
+                going live on KnockMedic.
+              </p>
+            </div>
+            <Link
+              href="/doctors"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#0D3D2B] hover:bg-[#092C1F] text-white text-xs sm:text-sm font-bold shrink-0 transition"
+            >
+              <span>View Onboarding Process</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </main>

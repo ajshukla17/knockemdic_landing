@@ -17,7 +17,7 @@ export default function HowItWorksPage() {
       number: '01',
       icon: Search,
       title: 'Search & Choose Specialist',
-      description: 'Filter 15,000+ verified doctors by specialty, city, clinic location, fees, or instant video call availability.',
+      description: 'Filter verified doctors by specialty, city, clinic location, fees, or instant video call availability.',
     },
     {
       number: '02',
@@ -71,7 +71,7 @@ export default function HowItWorksPage() {
       number: '01',
       icon: TestTube2,
       title: 'Select Diagnostic Package',
-      description: 'Choose from single blood tests or full body health packages from NABL-accredited labs (Thyrocare, Dr. Lal PathLabs).',
+      description: 'Choose from single blood tests or full body health packages from NABL-accredited diagnostic labs.',
     },
     {
       number: '02',
